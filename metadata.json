@@ -1,0 +1,7 @@
+{
+  "name": "Chibi Bead Engine",
+  "description": "Transform cinematic photos into 32x32 Chibi-style bead patterns using the Perler color palette.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
